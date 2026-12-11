@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    @apply bg-white text-slate-900 antialiased selection:bg-brand-600/15 selection:text-brand-700 dark:bg-navy-950 dark:text-slate-100 dark:selection:bg-brand-400/20 dark:selection:text-brand-300;
+    overflow-x: hidden;
+  }
+}
+
+/* Precision engineering blueprint millimeter grid */
+.engineering-grid {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(29, 78, 216, 0.048) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 78, 216, 0.048) 1px, transparent 1px);
+}
+
+.dark .engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(96, 165, 250, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.065) 1px, transparent 1px);
+}
+
+/* Subtle dual-scale architectural blueprint backdrop for Hero */
+.blueprint-hero {
+  background-size: 144px 144px, 144px 144px, 36px 36px, 36px 36px;
+  background-image:
+    linear-gradient(to right, rgba(29, 78, 216, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 78, 216, 0.08) 1px, transparent 1px),
+    linear-gradient(to right, rgba(29, 78, 216, 0.032) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(29, 78, 216, 0.032) 1px, transparent 1px);
+}
+
+.dark .blueprint-hero {
+  background-image:
+    linear-gradient(to right, rgba(96, 165, 250, 0.095) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.095) 1px, transparent 1px),
+    linear-gradient(to right, rgba(96, 165, 250, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(96, 165, 250, 0.04) 1px, transparent 1px);
+}
+
+/* Animated electrical energy flow dash on Hero SVG traces */
+@keyframes circuit-flow {
+  0% {
+    stroke-dashoffset: 240;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-circuit-flow {
+  stroke-dasharray: 28 212;
+  animation: circuit-flow 6.5s linear infinite;
+}
+
+.animate-circuit-flow-slow {
+  stroke-dasharray: 22 218;
+  animation: circuit-flow 9s linear infinite;
+}
+
+/* Elevated interactive card hover glow */
+.card-wow {
+  @apply transition-all duration-300 hover:-translate-y-1 hover:border-brand-500/60 hover:shadow-[0_18px_40px_-16px_rgba(29,78,216,0.22)] dark:hover:border-brand-400/50 dark:hover:shadow-[0_18px_40px_-16px_rgba(59,130,246,0.28)];
+}
+
+/* Refined scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-100 dark:bg-navy-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full bg-slate-300 hover:bg-slate-400 dark:bg-slate-700 dark:hover:bg-slate-600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-circuit-flow,
+  .animate-circuit-flow-slow {
+    animation: none;
+  }
+}
