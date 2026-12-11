@@ -65,6 +65,7 @@ describe('Portfolio Data & Filesystem Integrity', () => {
 
   it('verifies every cover image, gallery image, and document exists and is non-empty in public/', () => {
     assertPublicAssetExists(SITE_CONFIG.portrait);
+    assertPublicAssetExists('/images/hero-grid-bg.jpg');
 
     for (const project of PROJECTS) {
       assertPublicAssetExists(project.coverImage);
