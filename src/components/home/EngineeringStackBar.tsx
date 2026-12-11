@@ -52,8 +52,8 @@ export function EngineeringStackBar() {
               to={item.to}
               className="group flex items-center gap-3 rounded-xl border border-slate-200/90 bg-slate-50/70 px-3 py-2.5 transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-500/60 hover:bg-white hover:shadow-sm dark:border-slate-800 dark:bg-navy-900/70 dark:hover:border-brand-400/50 dark:hover:bg-navy-900"
             >
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-slate-200/80 bg-white text-brand-600 shadow-sm transition-colors group-hover:border-brand-600 group-hover:bg-brand-600 group-hover:text-white dark:border-slate-700/80 dark:bg-navy-950 dark:text-brand-400 dark:group-hover:border-brand-500 dark:group-hover:bg-brand-500 dark:group-hover:text-white">
-                <TechToolIcon name={item.label} className="h-4 w-4" />
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-brand-200/60 bg-white text-brand-600 shadow-sm ring-2 ring-brand-600/[0.04] transition-all duration-200 group-hover:scale-105 group-hover:border-brand-600 group-hover:bg-brand-600 group-hover:text-white dark:border-slate-700/80 dark:bg-navy-950 dark:text-brand-400 dark:ring-brand-400/[0.06] dark:group-hover:border-brand-500 dark:group-hover:bg-brand-500 dark:group-hover:text-white">
+                <TechToolIcon name={item.label} className="h-5 w-5" />
               </span>
               <div className="min-w-0 flex-1">
                 <p className="truncate text-xs font-bold text-slate-900 group-hover:text-brand-700 dark:text-slate-100 dark:group-hover:text-brand-300">

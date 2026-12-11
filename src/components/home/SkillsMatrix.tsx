@@ -159,8 +159,8 @@ export function SkillsMatrix() {
                         className="group rounded-2xl border border-slate-200/70 bg-slate-50/70 p-4 transition hover:border-brand-500/50 hover:bg-white dark:border-slate-800/80 dark:bg-navy-950/60 dark:hover:bg-navy-950"
                       >
                         <div className="flex items-start gap-3">
-                          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-slate-200/80 bg-white text-brand-600 shadow-sm transition group-hover:border-brand-600 group-hover:bg-brand-600 group-hover:text-white dark:border-slate-700/80 dark:bg-navy-900 dark:text-brand-400">
-                            <TechToolIcon name={item.name} className="h-4 w-4" />
+                          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-brand-200/60 bg-white text-brand-600 shadow-sm ring-2 ring-brand-600/[0.04] transition-all duration-200 group-hover:scale-105 group-hover:border-brand-600 group-hover:bg-brand-600 group-hover:text-white dark:border-slate-700/80 dark:bg-navy-900 dark:text-brand-400">
+                            <TechToolIcon name={item.name} className="h-5 w-5" />
                           </span>
                           <div className="min-w-0 flex-1">
                             <div className="flex flex-wrap items-center justify-between gap-2">
