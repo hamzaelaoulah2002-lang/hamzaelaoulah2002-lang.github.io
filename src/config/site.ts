@@ -1,7 +1,7 @@
 export const SITE_CONFIG = {
   fullName: 'Hamza EL-AOULA',
-  headline: 'Engineering Student | Electrical Engineering | Renewable Energy',
-  headlineFr: 'Élève Ingénieur en Génie Électrique & Énergies Renouvelables (GEER)',
+  headline: 'Génie électrique et énergies renouvelables',
+  headlineFr: 'Élève Ingénieur — Génie électrique et énergies renouvelables (GEER)',
   institution: 'ENSET Mohammedia – Université Hassan II',
   degreeLevel: "Cycle Ingénieur d'État (Bac+5)",
   location: 'Mohammedia, Maroc',
