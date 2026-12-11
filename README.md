@@ -1,6 +1,35 @@
-# Portfolio Professionnel d'Ingénieur — Hamza EL-AOULA
+<div align="center">
 
-Site web portfolio interactif présentant le parcours académique, les compétences techniques vérifiées, les expériences professionnelles et les **20 projets d'ingénierie documentés** de **Hamza EL-AOULA**, élève ingénieur d'État en **Génie Électrique et Énergies Renouvelables (GEER)** à l'**ENSET Mohammedia (Université Hassan II)**.
+# ⚡ Portfolio Professionnel d'Ingénieur — Hamza EL-AOULA
+
+### Élève Ingénieur d'État en Génie Électrique & Énergies Renouvelables (GEER) · ENSET Mohammedia
+
+[![Ouvrir le Portfolio en ligne](https://img.shields.io/badge/🌐_OUVRIR_LE_PORTFOLIO_EN_LIGNE-hamzaelaoulah2002--lang.github.io-1D4ED8?style=for-the-badge)](https://hamzaelaoulah2002-lang.github.io/)
+[![CV PDF](https://img.shields.io/badge/📄_CONSULTER_MON_CV-Google_Drive-0F172A?style=for-the-badge)](https://drive.google.com/file/d/1KJQf3a0WixXV40JHgfu7I7X1tN3GTvZK/view?usp=sharing)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamza_EL--AOULA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-el-aoula-b80025253/)
+
+**👉 Lien direct vers le site en ligne : [https://hamzaelaoulah2002-lang.github.io/](https://hamzaelaoulah2002-lang.github.io/)**
+
+<a href="https://hamzaelaoulah2002-lang.github.io/">
+  <img src="public/images/projects/pfa-getb-villa-cfo-cfa/dialux-3d-villa.jpg" alt="Aperçu du Portfolio d'Ingénieur Hamza EL-AOULA" width="760" />
+</a>
+
+</div>
+
+---
+
+## 🚀 Accès direct aux 8 projets phares & stages
+
+| Réalisation | Catégorie | Logiciels clés | Voir en ligne |
+| :--- | :--- | :--- | :--- |
+| **PFA GETB Ingénierie — Villa CFO/CFA (160 kVA)** | Stage Pro (2026) | `DIALux evo 3D` `AutoCAD` `Caneco BT` | [Ouvrir la fiche](https://hamzaelaoulah2002-lang.github.io/projects/pfa-getb-villa-cfo-cfa) |
+| **Micro-Réseau Intelligent Zénata (1,39 MWc · V2G)** | Projet S4 | `PVsyst` `HOMER Pro` `AutoCAD` `Python` | [Ouvrir la fiche](https://hamzaelaoulah2002-lang.github.io/projects/microgrid-zenata) |
+| **Stage GREENTHERM — PV Hybride Light Mall (37,76 kWc)** | Stage Pro (2025) | `PVsyst` `AutoCAD Electrical` `Li-ion` | [Ouvrir la fiche](https://hamzaelaoulah2002-lang.github.io/projects/pv-hybride-light-mall) |
+| **Convertisseur DC-DC Boost 12V→48V (30 W · MPPT)** | Projet S3 | `MATLAB/Simulink` `KiCad` `Proteus` `Fusion 360` | [Ouvrir la fiche](https://hamzaelaoulah2002-lang.github.io/projects/convertisseur-boost-12v-48v) |
+| **Smart Meter Bidirectionnel & Délestage Sélectif** | Projet S5 | `Simscape Electrical` `CEI 62053` `LiFePO4` | [Ouvrir la fiche](https://hamzaelaoulah2002-lang.github.io/projects/smart-meter-bidirectionnel) |
+| **Automatisation Machine Remplisseuse Siemens S7-300** | Projet S3 | `STEP 7` `LADDER` `PLCSIM` `FluidSIM` | [Ouvrir la fiche](https://hamzaelaoulah2002-lang.github.io/projects/automatisation-remplisseuse-s7-300) |
+| **Station Météo Connectée ESP32 (+ Maquette 3D 360°)** | Projet S1 | `ESP32` `Three.js 3D` `AsyncWebServer` | [Ouvrir en 3D](https://hamzaelaoulah2002-lang.github.io/projects/station-meteo-esp32) |
+| **Load Flow & Stabilité des Réseaux HT** | Projet S4 | `PowerWorld Simulator` `MATLAB` | [Ouvrir la fiche](https://hamzaelaoulah2002-lang.github.io/projects/powerworld-load-flow) |
 
 > **Objectif professionnel :** Recherche d'un stage de fin d'études (PFE) en Génie Électrique / Énergies Renouvelables à partir de **février 2027** (durée : **4 à 6 mois**).
 
